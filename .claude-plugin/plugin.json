@@ -1,5 +1,5 @@
 {
   "name": "instalar-skills-de-video",
-  "version": "0.1.0",
-  "description": "Instala las skills de Claude Code que recomienda un vídeo de Instagram, con revisión y confirmación una a una."
+  "version": "0.2.0",
+  "description": "Al enviar un enlace de Instagram, analiza el vídeo, instala las skills y plugins que recomienda tras revisarlos y aplica o explica lo que enseña."
 }
